@@ -6,6 +6,9 @@
 ## Project Overview
 This project involves designing an executive dashboard for a global retail company. Senior management needed a way to monitor sales performance, profitability, customer behavior and regional trends. Using Microsoft Power BI, raw data was transformed into an interactive dashboard to support strategic decision-making.
 
+## Global Superstore Visualizations
+![Executive BI dashboard]()
+
 ## Business Questions Answered
 1. What is the overall sales performance of the company?
 2. Which regions generate the highest sales and profit?
